@@ -58,18 +58,18 @@
 
 ## Cours 9 (06/12/2026)
 
+| Thème                                       | Méthode | Insister sur | Livre J2 | Fiche   |
+|:--------------------------------------------|:--------|:-------------|:---------|:--------|
+| Les matériels d'épuisement et d'assèchement |         |              | 139-142  | PPBE-A1 |
+| Les matériels électriques et d'éclairage    |         |              | 143-145  | PPBE-A2 |
+
+## Cours 10 (13/12/2026)
+
 | Thème                                                  | Méthode | Insister sur | Livre J2 | Fiche  |
 |:-------------------------------------------------------|:--------|:-------------|:---------|:-------|
 | Le lot de sauvetage et de protection contre les chutes |         |              | 98-113   | INC-B1 |
 | Le comportement et la réaction au feu des matériaux    |         |              | 122-124  | INC-C3 |
 | Les statuts des sapeurs-pompiers                       |         |              | 161      | SC-B1  |
-
-## Cours 10 (13/12/2026)
-
-| Thème                                       | Méthode | Insister sur | Livre J2 | Fiche   |
-|:--------------------------------------------|:--------|:-------------|:---------|:--------|
-| Les matériels d'épuisement et d'assèchement |         |              | 139-142  | PPBE-A1 |
-| Les matériels électriques et d'éclairage    |         |              | 143-145  | PPBE-A2 |
 
 ## Cours 11 (10/01/2027)
 

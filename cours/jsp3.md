@@ -33,19 +33,19 @@
 
 ## Cours 5 (06/12/2026)
 
-| Thème                                                  | Méthode            | Insister sur                                                                                                                                                           | Livre J3 | Fiche  |
-|:-------------------------------------------------------|:-------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-------|
-| Le lot de sauvetage et de protection contre les chutes | Travail en groupes | Faire 3 groupes qui expliquent chacun: sauvetage par l'extérieur, reconnaissance (point fixe humain), sauvetage en excavation<br>Demander qui fait quoi + précautions. | 132-139  | INC-B1 |
-| Notions élémentaires d'hydraulique                     |                    |                                                                                                                                                                        | 143      | INC-C1 |
-| Manœuvres                                              |                    |                                                                                                                                                                        |          |        |
-
-## Cours 6 (13/12/2026)
-
 | Thème                     | Méthode                                                                                    | Insister sur | Livre J3 | Fiche  |
 |:--------------------------|:-------------------------------------------------------------------------------------------|:-------------|:---------|:-------|
 | L'échelle à crochets      | Théorique en salle sur la nomenclature: ils préparent un exposé sur nomenclature et usages | Sécurité++   | 140      | INC-B2 |
 | Les points d'eau incendie |                                                                                            |              | 144-148  | INC-C2 |
 | Manœuvres                 |                                                                                            |              |          |        |
+
+## Cours 6 (13/12/2026)
+
+| Thème                                                  | Méthode            | Insister sur                                                                                                                                                           | Livre J3 | Fiche  |
+|:-------------------------------------------------------|:-------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-------|
+| Le lot de sauvetage et de protection contre les chutes | Travail en groupes | Faire 3 groupes qui expliquent chacun: sauvetage par l'extérieur, reconnaissance (point fixe humain), sauvetage en excavation<br>Demander qui fait quoi + précautions. | 132-139  | INC-B1 |
+| Notions élémentaires d'hydraulique                     |                    |                                                                                                                                                                        | 143      | INC-C1 |
+| Manœuvres                                              |                    |                                                                                                                                                                        |          |        |
 
 ## Cours 7 (10/01/2027)
 
